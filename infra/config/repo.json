@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "name": "contract-sql",
+  "name": "sql",
   "organization": "gardusi-gustavo",
   "layer": 1,
   "kind": "contract",

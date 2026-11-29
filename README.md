@@ -1,7 +1,7 @@
-# contract-sql
+# sql
 
 Relational contract: canonical DDL, migrations, indexing blueprints, and query patterns.
-Application data, seeds, and domain datasets stay in `database-*`.
+Application data, seeds, and domain datasets stay in each application under `data/`.
 
 ## Layout
 
